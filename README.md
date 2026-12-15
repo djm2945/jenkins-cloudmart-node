@@ -31,3 +31,16 @@ New features:
 Deployment:
 
 GitHub -> Jenkins -> Amazon EC2
+
+## Version 1.1.0
+
+New features:
+
+- 10 percent discount for orders of 200000 KRW or more
+- Dynamic promotion banner
+- Discount calculation in cart and backend
+- Automated validation of discount policy
+
+Deployment:
+
+GitHub -> Jenkins -> Amazon EC2
